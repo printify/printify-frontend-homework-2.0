@@ -1,0 +1,7 @@
+# See: https://github.com/printify/gha-shared-actions/tree/main/request-github-access-token#permission-configuration
+access:
+  - source: 'fyulorg/ai-agents-config'
+    permissions:
+      contents: write
+      pull_requests: write
+      workflows: write
